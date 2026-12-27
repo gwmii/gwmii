@@ -4,6 +4,6 @@
 
 hello there!!
 
-<a href="link">rentry.co</a>ㅤㅤ♡ㅤㅤ
-  <a href="link">prns.cc</a> 
+<a href="https://gwmii.straw.page">strawpg</a>ㅤㅤ♡ㅤㅤ
+  <a href="https://pronouns.cc/@gwmii">prns.cc</a> 
 </div>
